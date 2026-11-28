@@ -1,0 +1,32 @@
+{
+  "services": [
+    "**No advance payment.** Your booking is confirmed once I reply on WhatsApp.",
+    "**Please cancel at least 24 hours before your appointment**, so someone else can book that slot.",
+    "To cancel, just enter your booking ID below and send it on WhatsApp.",
+    "**Running late?** Please arrive on time. If you are more than 15 minutes late, I may need to do a simpler design so the next client is not kept waiting.",
+    "**Final price:** confirmed by me based on your reference picture and the work done, paid by UPI after your appointment."
+  ],
+  "pressOn": [
+    "**No returns, no refunds.**",
+    "Orders can be cancelled within 24 hours of ordering, using your booking ID.",
+    "Final prices depend on the reference picture and the final outcome.",
+    "Made to order in about 5–7 days.",
+    "Courier charges are extra and confirmed on WhatsApp. Pick up from the studio is free.",
+    "Payment by UPI after I confirm your order on WhatsApp."
+  ],
+  "courses": [
+    "Send your booking on WhatsApp. Once I confirm your batch dates, book your seat by paying **a minimum 15% advance** of the course fee by UPI.",
+    "Pay the rest by the end of the course. If it's unpaid, the completion certificate won't be given.",
+    "**Cancel within 24 hours of booking:** full refund of the booking advance within 3 business days.",
+    "**Cancel after 24 hours:** a 10% cancellation fee is deducted and the rest is refunded.",
+    "Group batch: if you miss a class, you can attend it later with another batch. No refund for a no-show."
+  ],
+  "general": [
+    "Services: no advance needed; booking confirmed once I reply.",
+    "Services: please cancel at least 24 hours before so someone else can book that slot.",
+    "Press-ons: no returns, no refunds; cancel within 24 hours of ordering.",
+    "To cancel anything, just send your booking ID.",
+    "Over 15 minutes late may mean a simpler design.",
+    "Extra art or repairs may change the price; I'll tell you first."
+  ]
+}

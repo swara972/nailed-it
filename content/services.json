@@ -1,0 +1,284 @@
+[
+  {
+    "id": "A",
+    "name": "Gel polish on natural nails",
+    "shortName": "Gel polish",
+    "lasts": "2–3 weeks",
+    "description": "Glossy gel colour painted on your own nails and cured under a lamp. Shiny, chip-resistant and quick to dry; no added length.",
+    "naturalNails": true,
+    "application": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 270
+      },
+      "bothHands": {
+        "minutes": 90,
+        "price": 500
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 600
+      }
+    },
+    "refill": "none",
+    "removal": {
+      "oneHand": {
+        "minutes": 45,
+        "price": 70
+      },
+      "bothHands": {
+        "minutes": 60,
+        "price": 100
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 150
+      }
+    }
+  },
+  {
+    "id": "B",
+    "name": "Gel overlay / structured gel polish",
+    "shortName": "Gel overlay",
+    "lasts": "2–3 weeks",
+    "description": "A stronger builder-gel layer over your natural nails. Gives a smooth, even shape and protects weak or thin nails while they grow.",
+    "naturalNails": true,
+    "application": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 370
+      },
+      "bothHands": {
+        "minutes": 120,
+        "price": 600
+      },
+      "toes": {
+        "minutes": 120,
+        "price": 700
+      }
+    },
+    "refill": "own",
+    "refillPrices": {
+      "oneHand": {
+        "minutes": 90,
+        "price": 90
+      },
+      "bothHands": {
+        "minutes": 120,
+        "price": 120
+      },
+      "toes": {
+        "minutes": 150,
+        "price": 180
+      }
+    },
+    "removal": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 90
+      },
+      "bothHands": {
+        "minutes": 90,
+        "price": 120
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 180
+      }
+    }
+  },
+  {
+    "id": "C",
+    "name": "Temporary extensions",
+    "shortName": "Temporary ext.",
+    "lasts": "2–3 weeks",
+    "description": "Ready-made tips fixed with gel for quick, easy length. Great for a function or a short trip, and simple to remove.",
+    "naturalNails": false,
+    "application": {
+      "oneHand": {
+        "minutes": 90,
+        "price": 470
+      },
+      "bothHands": {
+        "minutes": 120,
+        "price": 700
+      },
+      "toes": {
+        "minutes": 120,
+        "price": 800
+      }
+    },
+    "refill": "none",
+    "removal": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 90
+      },
+      "bothHands": {
+        "minutes": 90,
+        "price": 140
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 190
+      }
+    }
+  },
+  {
+    "id": "D",
+    "name": "Hard / builder gel extensions",
+    "shortName": "Hard gel ext.",
+    "lasts": "2–3 weeks",
+    "description": "Length sculpted with strong hard gel. Thin, natural-looking and durable, and can be refilled as your nails grow.",
+    "naturalNails": false,
+    "application": {
+      "oneHand": {
+        "minutes": 120,
+        "price": 600
+      },
+      "bothHands": {
+        "minutes": 180,
+        "price": 1200
+      },
+      "toes": {
+        "minutes": 180,
+        "price": 1700
+      }
+    },
+    "refill": "same",
+    "removal": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 100
+      },
+      "bothHands": {
+        "minutes": 90,
+        "price": 150
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 200
+      }
+    }
+  },
+  {
+    "id": "E",
+    "name": "Soft gel / Gel-X extensions",
+    "shortName": "Gel-X ext.",
+    "lasts": "2–3 weeks",
+    "description": "Full-cover soft-gel tips bonded to your nails. Light, flexible and comfortable, with a smooth natural finish.",
+    "naturalNails": false,
+    "application": {
+      "oneHand": {
+        "minutes": 120,
+        "price": 600
+      },
+      "bothHands": {
+        "minutes": 180,
+        "price": 1200
+      },
+      "toes": {
+        "minutes": 180,
+        "price": 1700
+      }
+    },
+    "refill": "same",
+    "removal": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 150
+      },
+      "bothHands": {
+        "minutes": 90,
+        "price": 200
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 250
+      }
+    }
+  },
+  {
+    "id": "F",
+    "name": "Acrylic extensions",
+    "shortName": "Acrylic",
+    "lasts": "3–4 weeks",
+    "description": "Classic acrylic (liquid and powder) extensions. Very strong and long-lasting, ideal for long lengths and bold shapes.",
+    "naturalNails": false,
+    "application": {
+      "oneHand": {
+        "minutes": 120,
+        "price": 700
+      },
+      "bothHands": {
+        "minutes": 180,
+        "price": 1400
+      },
+      "toes": {
+        "minutes": 180,
+        "price": 1800
+      }
+    },
+    "refill": "same",
+    "removal": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 100
+      },
+      "bothHands": {
+        "minutes": 90,
+        "price": 150
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 200
+      }
+    }
+  },
+  {
+    "id": "G",
+    "name": "Dual forms extensions",
+    "shortName": "Dual forms",
+    "lasts": "2–3 weeks",
+    "description": "Length built with gel in reusable dual forms, so every nail gets the same even shape and thickness.",
+    "naturalNails": false,
+    "application": {
+      "oneHand": {
+        "minutes": 120,
+        "price": 700
+      },
+      "bothHands": {
+        "minutes": 180,
+        "price": 1400
+      },
+      "toes": {
+        "minutes": 180,
+        "price": 1800
+      }
+    },
+    "refill": "same",
+    "removal": {
+      "oneHand": {
+        "minutes": 60,
+        "price": 100
+      },
+      "bothHands": {
+        "minutes": 90,
+        "price": 150
+      },
+      "toes": {
+        "minutes": 90,
+        "price": 200
+      }
+    }
+  },
+  {
+    "id": "H",
+    "name": "Natural nail length correction",
+    "shortName": "Length correction",
+    "lasts": "3–4 weeks",
+    "description": "Fixes broken or uneven natural nails so all your nails match in length and shape. Application, refill and removal depend on your current nail shape.",
+    "naturalNails": true,
+    "startsFrom": 299
+  }
+]

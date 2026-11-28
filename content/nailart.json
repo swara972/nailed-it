@@ -1,0 +1,330 @@
+{
+  "colours": [
+    {
+      "name": "Classic red",
+      "hex": "#c8102e"
+    },
+    {
+      "name": "Cherry",
+      "hex": "#9b111e"
+    },
+    {
+      "name": "Wine",
+      "hex": "#7b1230"
+    },
+    {
+      "name": "Maroon",
+      "hex": "#5c0a1e"
+    },
+    {
+      "name": "Burgundy",
+      "hex": "#800020"
+    },
+    {
+      "name": "Coral",
+      "hex": "#ff6f61"
+    },
+    {
+      "name": "Peach",
+      "hex": "#ffb38a"
+    },
+    {
+      "name": "Orange",
+      "hex": "#ff7f27"
+    },
+    {
+      "name": "Mustard",
+      "hex": "#e1ad01"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#ffe066"
+    },
+    {
+      "name": "Mint",
+      "hex": "#a8e6cf"
+    },
+    {
+      "name": "Sage",
+      "hex": "#9fb59a"
+    },
+    {
+      "name": "Olive",
+      "hex": "#708238"
+    },
+    {
+      "name": "Emerald",
+      "hex": "#2e8b57"
+    },
+    {
+      "name": "Teal",
+      "hex": "#008080"
+    },
+    {
+      "name": "Baby blue",
+      "hex": "#bcd9f5"
+    },
+    {
+      "name": "Sky blue",
+      "hex": "#8fbde3"
+    },
+    {
+      "name": "Royal blue",
+      "hex": "#2a52be"
+    },
+    {
+      "name": "Navy",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "Lavender",
+      "hex": "#c8b6e2"
+    },
+    {
+      "name": "Lilac",
+      "hex": "#b9a3d6"
+    },
+    {
+      "name": "Purple",
+      "hex": "#6a3d9a"
+    },
+    {
+      "name": "Plum",
+      "hex": "#5e2750"
+    },
+    {
+      "name": "Mauve",
+      "hex": "#9d6b7f"
+    },
+    {
+      "name": "Dusty rose",
+      "hex": "#c98b95"
+    },
+    {
+      "name": "Rose",
+      "hex": "#e2728a"
+    },
+    {
+      "name": "Hot pink",
+      "hex": "#ff4f9a"
+    },
+    {
+      "name": "Baby pink",
+      "hex": "#f5b8c8"
+    },
+    {
+      "name": "Blush",
+      "hex": "#f2c7c7"
+    },
+    {
+      "name": "Nude",
+      "hex": "#e3b29c"
+    },
+    {
+      "name": "Beige",
+      "hex": "#d9c3a5"
+    },
+    {
+      "name": "Caramel",
+      "hex": "#b07d4f"
+    },
+    {
+      "name": "Mocha",
+      "hex": "#8a5a44"
+    },
+    {
+      "name": "Chocolate",
+      "hex": "#4e2a1e"
+    },
+    {
+      "name": "Grey",
+      "hex": "#9a9a9a"
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#3b3b3b"
+    },
+    {
+      "name": "Black",
+      "hex": "#1d1a1f"
+    },
+    {
+      "name": "Milky white",
+      "hex": "#f4efe9"
+    },
+    {
+      "name": "Pure white",
+      "hex": "#ffffff"
+    },
+    {
+      "name": "Clear",
+      "hex": "clear"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "std",
+      "name": "Standard",
+      "pricePerFinger": 19,
+      "description": "Blossom, marble, stickers, glitter and more",
+      "designs": [
+        {
+          "key": "blossom",
+          "name": "Blossom",
+          "image": "img/art/blossom.webp"
+        },
+        {
+          "key": "marble",
+          "name": "Marble",
+          "image": "img/art/marble.webp"
+        },
+        {
+          "key": "sticker",
+          "name": "Stickers",
+          "image": "img/art/sticker.webp"
+        },
+        {
+          "key": "glitter",
+          "name": "Glitter",
+          "image": "img/art/glitter.webp"
+        },
+        {
+          "key": "bow",
+          "name": "Bow (hand painted)",
+          "image": "img/art/bow.webp"
+        },
+        {
+          "key": "spider",
+          "name": "Spider gel art",
+          "image": "img/art/spider.webp"
+        },
+        {
+          "key": "butterfly",
+          "name": "Simple butterfly (hand painted)",
+          "image": "img/art/butterfly.webp"
+        },
+        {
+          "key": "dotting",
+          "name": "Dotting art",
+          "image": "img/art/dotting.webp"
+        }
+      ]
+    },
+    {
+      "id": "prem",
+      "name": "Premium",
+      "pricePerFinger": 29,
+      "description": "French, ombré, cat eye, chrome and more",
+      "designs": [
+        {
+          "key": "french",
+          "name": "French",
+          "image": "img/art/french.webp"
+        },
+        {
+          "key": "rhinefew",
+          "name": "Few rhinestones / pearls / charms",
+          "image": "img/art/rhinefew.webp"
+        },
+        {
+          "key": "ombre",
+          "name": "Ombré",
+          "image": "img/art/ombre.webp"
+        },
+        {
+          "key": "cateye",
+          "name": "Cat eye",
+          "image": "img/art/cateye.webp"
+        },
+        {
+          "key": "foil",
+          "name": "Foil metallic",
+          "image": "img/art/foil.webp"
+        },
+        {
+          "key": "mylar",
+          "name": "Mylar",
+          "image": "img/art/mylar.webp"
+        },
+        {
+          "key": "chrome",
+          "name": "Chrome (aurora, halo, metallic)",
+          "image": "img/art/chrome.webp"
+        },
+        {
+          "key": "animal",
+          "name": "Animal print",
+          "image": "img/art/animal.webp"
+        }
+      ]
+    },
+    {
+      "id": "lux",
+      "name": "Luxury",
+      "pricePerFinger": 39,
+      "description": "3D, shell, rhinestones, intricate designs and more",
+      "designs": [
+        {
+          "key": "shell",
+          "name": "Inbuilt shell (real shell parts)",
+          "image": "img/art/shell.webp"
+        },
+        {
+          "key": "d3",
+          "name": "3D",
+          "image": "img/art/d3.webp"
+        },
+        {
+          "key": "isochrome",
+          "name": "Isolated chrome",
+          "image": "img/art/isochrome.webp"
+        },
+        {
+          "key": "bangle",
+          "name": "Bangle art",
+          "image": "img/art/bangle.webp"
+        },
+        {
+          "key": "rhinefull",
+          "name": "Full finger rhinestones / pearls / charms",
+          "image": "img/art/rhinefull.webp"
+        },
+        {
+          "key": "sugar",
+          "name": "Sugar effect (glitter or non-glitter)",
+          "image": "img/art/sugar.webp"
+        },
+        {
+          "key": "neon",
+          "name": "Neon",
+          "image": "img/art/neon.webp"
+        },
+        {
+          "key": "dried",
+          "name": "Dried flower",
+          "image": "img/art/dried.webp"
+        },
+        {
+          "key": "decal",
+          "name": "Water decal",
+          "image": "img/art/decal.webp"
+        },
+        {
+          "key": "intricate",
+          "name": "Intricate designs",
+          "image": "img/art/intricate.webp"
+        },
+        {
+          "key": "mermaid",
+          "name": "Mermaid",
+          "image": "img/art/mermaid.webp"
+        },
+        {
+          "key": "galaxy",
+          "name": "Galaxy",
+          "image": "img/art/galaxy.webp"
+        }
+      ]
+    }
+  ]
+}

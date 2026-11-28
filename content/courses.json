@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c1",
+    "name": "Self Nail Art Course",
+    "duration": "3 days",
+    "durationNote": "",
+    "about": "Learn gel polish techniques along with nail care and preparation, plus basic nail art techniques. Practice materials are provided in class, and you get a completion certificate.",
+    "learn": "Gel polish, nail care and prep, basic nail art",
+    "pricesAreStarting": false,
+    "certificate": true,
+    "prices": [
+      {
+        "label": "1-to-1 class",
+        "price": 999
+      },
+      {
+        "label": "Group batch (2–4)",
+        "price": 699
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Basic to Advance Nail Art Course",
+    "duration": "15 days",
+    "durationNote": "",
+    "about": "Learn basic to advanced nail extensions and designs. Practice materials are provided in class, and you get a completion certificate.",
+    "learn": "Nail extensions and designs, from basic to advanced",
+    "pricesAreStarting": false,
+    "certificate": true,
+    "prices": [
+      {
+        "label": "1-to-1 class",
+        "price": 5999
+      },
+      {
+        "label": "Group batch (2–3)",
+        "price": 4999
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Press-on Nails Course",
+    "duration": "2–5 days",
+    "durationNote": "depends on your nail art skills",
+    "about": "Learn how to make press-on nail sets and how to sell them online and offline. The duration depends on how much you already know about nail art techniques. You get a completion certificate.",
+    "learn": "How to make press-on nails, and sell them online and offline",
+    "pricesAreStarting": true,
+    "certificate": true,
+    "prices": [
+      {
+        "label": "1-to-1 class",
+        "price": 999
+      },
+      {
+        "label": "Group batch (2–3)",
+        "price": 799
+      }
+    ]
+  }
+]

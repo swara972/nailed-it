@@ -1,0 +1,22 @@
+{
+  "whatsapp": "919064943142",
+  "address": "4th Lane, Harinathpuram, Nellore, Andhra Pradesh (exact location shared on booking)",
+  "mapUrl": "https://maps.app.goo.gl/R57noNLYt5AAC8Ha7",
+  "openTime": "09:30",
+  "closeTime": "19:30",
+  "closedDay": "none",
+  "daysAhead": 21,
+  "upiId": "shorolipi972@okhdfcbank",
+  "cancelHours": 24,
+  "pressCancelHours": 24,
+  "pressDays": "5–7 days",
+  "courseAdvancePct": 15,
+  "courseFullRefundHours": 24,
+  "courseFeePct": 10,
+  "courseRefundDays": 3,
+  "artMinutes": {
+    "standard": 60,
+    "premium": 120,
+    "luxury": 180
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "categories": [
+    {
+      "id": "std",
+      "name": "Standard",
+      "startsFrom": 299,
+      "description": "Solid colours, French tips and simple art."
+    },
+    {
+      "id": "prem",
+      "name": "Premium",
+      "startsFrom": 499,
+      "description": "Chrome, cat eye, animal print and more detailed art."
+    },
+    {
+      "id": "lux",
+      "name": "Luxury",
+      "startsFrom": 899,
+      "description": "3D art, rhinestones, charms and intricate designs."
+    }
+  ],
+  "sets": [
+    {
+      "category": "std",
+      "image": "img/press/p30.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p31.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p32.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p33.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p34.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p35.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p36.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p37.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p38.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p39.webp"
+    },
+    {
+      "category": "std",
+      "image": "img/press/p40.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p40.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p41.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p42.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p43.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p44.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p45.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p46.webp"
+    },
+    {
+      "category": "prem",
+      "image": "img/press/p47.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p48.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p49.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p50.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p51.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p52.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p53.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p54.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p55.webp"
+    },
+    {
+      "category": "lux",
+      "image": "img/press/p56.webp"
+    }
+  ]
+}
