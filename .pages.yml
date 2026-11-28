@@ -1,0 +1,618 @@
+# Admin panel for Nailed It! Sign in at https://app.pagescms.org
+# Each save updates GitHub, and the website updates itself in about a minute.
+
+media:
+  input: img
+  output: img
+  categories:
+  - image
+content:
+- name: busy
+  label: 📅 Busy dates & booked slots
+  type: file
+  path: content/busy.json
+  format: json
+  list: true
+  description: Add a day off, or a time that's already booked, so clients can't pick it. Leave From and To empty to block the whole day.
+  fields:
+  - name: date
+    label: Date
+    type: date
+    required: true
+  - name: from
+    label: From (leave empty to block the whole day)
+    type: select
+    options:
+      values:
+      - "07:00"
+      - "07:30"
+      - "08:00"
+      - "08:30"
+      - "09:00"
+      - "09:30"
+      - "10:00"
+      - "10:30"
+      - "11:00"
+      - "11:30"
+      - "12:00"
+      - "12:30"
+      - "13:00"
+      - "13:30"
+      - "14:00"
+      - "14:30"
+      - "15:00"
+      - "15:30"
+      - "16:00"
+      - "16:30"
+      - "17:00"
+      - "17:30"
+      - "18:00"
+      - "18:30"
+      - "19:00"
+      - "19:30"
+      - "20:00"
+      - "20:30"
+      - "21:00"
+      - "21:30"
+      - "22:00"
+      - "22:30"
+  - name: to
+    label: To
+    type: select
+    options:
+      values:
+      - "07:00"
+      - "07:30"
+      - "08:00"
+      - "08:30"
+      - "09:00"
+      - "09:30"
+      - "10:00"
+      - "10:30"
+      - "11:00"
+      - "11:30"
+      - "12:00"
+      - "12:30"
+      - "13:00"
+      - "13:30"
+      - "14:00"
+      - "14:30"
+      - "15:00"
+      - "15:30"
+      - "16:00"
+      - "16:30"
+      - "17:00"
+      - "17:30"
+      - "18:00"
+      - "18:30"
+      - "19:00"
+      - "19:30"
+      - "20:00"
+      - "20:30"
+      - "21:00"
+      - "21:30"
+      - "22:00"
+      - "22:30"
+  - name: note
+    label: Note for yourself (not shown on the site)
+    type: string
+- name: gallery
+  label: 🖼️ Gallery (Fresh from the studio)
+  type: file
+  path: content/gallery.json
+  format: json
+  list: true
+  description: Photos in the moving carousel. Drag to change the order.
+  fields:
+  - name: image
+    label: Photo
+    type: image
+    required: true
+    options:
+      path: img/gal
+  - name: base
+    label: Base used
+    type: string
+  - name: art
+    label: Nail art used
+    type: string
+- name: reviews
+  label: ⭐ Client reviews
+  type: file
+  path: content/reviews.json
+  format: json
+  list: true
+  fields:
+  - name: image
+    label: Screenshot or photo
+    type: image
+    options:
+      path: img/rev
+  - name: text
+    label: Short quote
+    type: string
+  - name: note
+    label: Small label (e.g. Instagram story)
+    type: string
+- name: services
+  label: 💅 Services & prices (bases)
+  type: file
+  path: content/services.json
+  format: json
+  list: true
+  description: Prices in ₹. Minutes are used to work out free time slots.
+  fields:
+  - name: id
+    type: string
+    hidden: true
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: shortName
+    label: Short name (for the cart)
+    type: string
+  - name: lasts
+    label: Lasts (e.g. 2–3 weeks)
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: naturalNails
+    label: Done on natural nails (no added length)
+    type: boolean
+  - name: startsFrom
+    label: "'Starts from' price, only for services without fixed prices (like length correction)"
+    type: number
+  - name: application
+    label: Application
+    type: object
+    fields:
+    - name: oneHand
+      label: One hand
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+    - name: bothHands
+      label: Both hands
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+    - name: toes
+      label: Toes
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+  - name: refill
+    label: Refills
+    type: select
+    options:
+      values:
+      - value: none
+        label: No refills
+      - value: same
+        label: Same price as application
+      - value: own
+        label: Own refill prices (below)
+  - name: refillPrices
+    label: Refill prices
+    type: object
+    fields:
+    - name: oneHand
+      label: One hand
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+    - name: bothHands
+      label: Both hands
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+    - name: toes
+      label: Toes
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+    description: Only used if Refills is set to 'Own refill prices'.
+  - name: removal
+    label: Removal
+    type: object
+    fields:
+    - name: oneHand
+      label: One hand
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+    - name: bothHands
+      label: Both hands
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+    - name: toes
+      label: Toes
+      type: object
+      fields:
+      - name: minutes
+        label: Minutes
+        type: number
+      - name: price
+        label: Price (₹)
+        type: number
+- name: nailart
+  label: 🎨 Nail art & gel colours
+  type: file
+  path: content/nailart.json
+  format: json
+  fields:
+  - name: colours
+    label: Free gel polish colours
+    type: object
+    list: true
+    fields:
+    - name: name
+      label: Colour name
+      type: string
+      required: true
+    - name: hex
+      label: 'Colour code (e.g. #ff4f9a)'
+      type: string
+      description: Pick the shade at htmlcolorcodes.com and paste the code.
+  - name: tiers
+    label: Nail art tiers
+    type: object
+    list: true
+    fields:
+    - name: id
+      type: string
+      hidden: true
+    - name: name
+      label: Tier name
+      type: string
+      required: true
+    - name: pricePerFinger
+      label: Price per finger (₹)
+      type: number
+    - name: description
+      label: Short description
+      type: string
+    - name: designs
+      label: Designs
+      type: object
+      list: true
+      fields:
+      - name: key
+        type: string
+        hidden: true
+      - name: name
+        label: Design name
+        type: string
+        required: true
+      - name: image
+        label: Picture
+        type: image
+        options:
+          path: img/art
+- name: presson
+  label: 💖 Press-on nails
+  type: file
+  path: content/presson.json
+  format: json
+  fields:
+  - name: categories
+    label: Categories
+    type: object
+    list: true
+    fields:
+    - name: id
+      type: string
+      hidden: true
+    - name: name
+      label: Name
+      type: string
+      required: true
+    - name: startsFrom
+      label: Starts from (₹)
+      type: number
+    - name: description
+      label: Description
+      type: string
+  - name: sets
+    label: Sets
+    type: object
+    list: true
+    fields:
+    - name: category
+      label: Category
+      type: select
+      required: true
+      options:
+        values:
+        - value: std
+          label: Standard
+        - value: prem
+          label: Premium
+        - value: lux
+          label: Luxury
+    - name: image
+      label: Photo
+      type: image
+      required: true
+      options:
+        path: img/press
+    - name: name
+      label: Name (optional)
+      type: string
+    - name: price
+      label: Price (optional, ₹; empty = category's starting price)
+      type: number
+- name: courses
+  label: 🎓 Nail courses
+  type: file
+  path: content/courses.json
+  format: json
+  list: true
+  fields:
+  - name: id
+    type: string
+    hidden: true
+  - name: name
+    label: Course name
+    type: string
+    required: true
+  - name: duration
+    label: Duration (e.g. 3 days)
+    type: string
+  - name: durationNote
+    label: Note under duration (optional)
+    type: string
+  - name: about
+    label: About
+    type: text
+  - name: learn
+    label: What you'll learn
+    type: string
+  - name: pricesAreStarting
+    label: Show prices as 'from'
+    type: boolean
+  - name: certificate
+    label: Certificate given
+    type: boolean
+  - name: prices
+    label: Prices
+    type: object
+    list: true
+    fields:
+    - name: label
+      label: Class type (e.g. 1-to-1 class)
+      type: string
+    - name: price
+      label: Price (₹)
+      type: number
+- name: faq
+  label: ❓ Good to know (FAQ)
+  type: file
+  path: content/faq.json
+  format: json
+  list: true
+  fields:
+  - name: question
+    label: Question
+    type: string
+    required: true
+  - name: answer
+    label: Answer
+    type: text
+- name: policies
+  label: 📜 Policies
+  type: file
+  path: content/policies.json
+  format: json
+  description: One rule per box. Add, edit, remove or drag to reorder. Put **two stars** around words to make them bold.
+  fields:
+  - name: services
+    label: 'Services: booking & cancellation policy'
+    type: text
+    list: true
+  - name: pressOn
+    label: Press-on nails policy
+    type: text
+    list: true
+  - name: courses
+    label: Nail course booking policy
+    type: text
+    list: true
+  - name: general
+    label: Short policies list (Contact section)
+    type: text
+    list: true
+- name: settings
+  label: ⚙️ Settings
+  type: file
+  path: content/settings.json
+  format: json
+  fields:
+  - name: whatsapp
+    label: WhatsApp number (with 91, no +)
+    type: string
+  - name: address
+    label: Address
+    type: text
+  - name: mapUrl
+    label: Google Maps link
+    type: string
+  - name: openTime
+    label: Opening time
+    type: select
+    options:
+      values:
+      - "07:00"
+      - "07:30"
+      - "08:00"
+      - "08:30"
+      - "09:00"
+      - "09:30"
+      - "10:00"
+      - "10:30"
+      - "11:00"
+      - "11:30"
+      - "12:00"
+      - "12:30"
+      - "13:00"
+      - "13:30"
+      - "14:00"
+      - "14:30"
+      - "15:00"
+      - "15:30"
+      - "16:00"
+      - "16:30"
+      - "17:00"
+      - "17:30"
+      - "18:00"
+      - "18:30"
+      - "19:00"
+      - "19:30"
+      - "20:00"
+      - "20:30"
+      - "21:00"
+      - "21:30"
+      - "22:00"
+      - "22:30"
+  - name: closeTime
+    label: Closing time
+    type: select
+    options:
+      values:
+      - "07:00"
+      - "07:30"
+      - "08:00"
+      - "08:30"
+      - "09:00"
+      - "09:30"
+      - "10:00"
+      - "10:30"
+      - "11:00"
+      - "11:30"
+      - "12:00"
+      - "12:30"
+      - "13:00"
+      - "13:30"
+      - "14:00"
+      - "14:30"
+      - "15:00"
+      - "15:30"
+      - "16:00"
+      - "16:30"
+      - "17:00"
+      - "17:30"
+      - "18:00"
+      - "18:30"
+      - "19:00"
+      - "19:30"
+      - "20:00"
+      - "20:30"
+      - "21:00"
+      - "21:30"
+      - "22:00"
+      - "22:30"
+  - name: closedDay
+    label: Weekly day off
+    type: select
+    options:
+      values:
+      - value: none
+        label: Open every day
+      - value: Sunday
+        label: Sunday
+      - value: Monday
+        label: Monday
+      - value: Tuesday
+        label: Tuesday
+      - value: Wednesday
+        label: Wednesday
+      - value: Thursday
+        label: Thursday
+      - value: Friday
+        label: Friday
+      - value: Saturday
+        label: Saturday
+  - name: daysAhead
+    label: How many days ahead clients can book
+    type: number
+  - name: upiId
+    label: UPI ID
+    type: string
+  - name: cancelHours
+    label: 'Services: cancel at least this many hours before'
+    type: number
+  - name: pressCancelHours
+    label: 'Press-ons: can cancel within this many hours of ordering'
+    type: number
+  - name: pressDays
+    label: 'Press-ons: making time (e.g. 5–7 days)'
+    type: string
+  - name: courseAdvancePct
+    label: 'Courses: minimum advance (%)'
+    type: number
+  - name: courseFullRefundHours
+    label: 'Courses: full refund if cancelled within (hours)'
+    type: number
+  - name: courseFeePct
+    label: 'Courses: cancellation fee after that (%)'
+    type: number
+  - name: courseRefundDays
+    label: 'Courses: refund within (business days)'
+    type: number
+  - name: artMinutes
+    label: Nail art time for all 10 fingers (minutes)
+    type: object
+    fields:
+    - name: standard
+      label: Standard
+      type: number
+    - name: premium
+      label: Premium
+      type: number
+    - name: luxury
+      label: Luxury
+      type: number
+  description: Numbers used for booking and prices. If you change a cancellation time or %, also change the wording in 📜 Policies.
